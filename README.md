@@ -14,3 +14,4 @@ En este sentido, git es la tecnologia y github es una herramienta que utiliza gi
 - add
 - commit
 - push
+- pull
